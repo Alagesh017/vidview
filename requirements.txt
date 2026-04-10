@@ -1,0 +1,6 @@
+Flask
+Flask-SocketIO
+python-socketio
+flask-cors
+eventlet
+gunicorn
